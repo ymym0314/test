@@ -65,6 +65,7 @@ function App() {
                   {todo}
                   <button onClick={() => handleDelete(index)}>削除</button>
                   <button onClick={() => handleEdit(index)}>編集</button>
+                  <button>死ね</button>
                 </>
               )}
             </li>
